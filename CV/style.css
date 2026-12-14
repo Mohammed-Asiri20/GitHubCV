@@ -1,0 +1,127 @@
+/**{outline: 2px solid darkblue;}*/
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    height: 100vh;
+    background-image: linear-gradient(to right, black , #4f4d4d);
+}
+.father{
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+header{
+    height: 50px;
+    width: 100%;
+    background: transparent;
+    display: flex;
+    align-items:center ;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: 200;
+}
+h3{
+    color: #b7d9da;
+    font-size: 37px;
+    padding: 8px;
+    margin: 10px 5px;
+    padding: 5px;
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 30px;
+}
+ul li a{
+    color: #00cccf;
+    text-decoration: none;
+    transition: 0.5s;
+    border-radius: 25px;
+    padding: 8px;
+    background-color: #4f4d4d;
+}
+ul li a:hover{
+    font-size: 33px;
+}
+.mhto{
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap:15px;
+    padding: 28px;
+    box-sizing: border-box;
+}
+img{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+}
+#Pp1{
+    color: white;
+    font-size: 26px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+.sosh{
+    display: flex;
+    justify-content: end;
+    padding: 28px;
+    box-sizing: border-box;
+    align-items: center;
+    text-align: center;
+}
+.text{
+    color: #eae7e7;
+    width: 250px;
+    margin-left: auto;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+.text h2{
+     margin-right: 5px;
+     padding-right: 7px;
+}
+.text p{
+    margin-right: 10px;
+    padding-top: 2px;
+}
+
+@media (max-width:600px) {
+    .father{
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    } 
+    header{
+        order: 0;
+        height: auto;
+        margin-top: 16px;
+    }
+    .mhto{
+        flex-direction: column-reverse;
+        justify-content: center;
+    }
+    .sosh{
+        justify-content: center;
+    }
+    .text{
+        margin-left: 0;
+        width: 90%;
+    }
+    ul{
+        gap: 8px;
+    }
+    ul li a{
+        font-size: 14px;
+    }
+}
